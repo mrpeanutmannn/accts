@@ -1,0 +1,17 @@
+# Only the public site and repository instructions belong here.
+/*
+!/public/
+!/.gitattributes
+!/.gitignore
+!/README.md
+/public/**/.*
+/public/**/Thumbs.db
+/public/**/*.bak
+/public/**/*.log
+/public/**/*.php*
+/public/**/*.cgi
+/public/**/*.sql*
+/public/**/*.zip
+/public/**/*.pem
+/public/**/*.key
+/public/_worker.js

@@ -1,0 +1,2 @@
+# Serve and verify exactly the same bytes on Windows and Cloudflare.
+public/** -text
